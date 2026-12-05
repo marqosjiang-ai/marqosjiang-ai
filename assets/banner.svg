@@ -28,8 +28,7 @@
   <text x="80" y="152" font-family="'Helvetica Neue', Arial, sans-serif" font-size="56" font-weight="700" fill="#FFFFFF" letter-spacing="1">MarcJiang</text>
 
   <!-- positioning line -->
-  <text x="80" y="200" font-family="'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="600" fill="#DCE9F7">AI-Native Workflow Engineer for Hospitality</text>
-  <text x="80" y="232" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" font-style="italic" fill="#9CC4F0">Hotel operations, translated into auditable AI workflows.</text>
+  <text x="80" y="200" font-family="'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="600" fill="#DCE9F7">builds auditable AI workflows for hotels</text>
 
   <!-- slogan divider -->
   <rect x="80" y="252" width="1120" height="1" fill="#FFFFFF" fill-opacity="0.18"/>

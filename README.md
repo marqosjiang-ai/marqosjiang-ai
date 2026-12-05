@@ -4,7 +4,7 @@
 
 <br/>
 
-**AI-Native Workflow Engineer for Hospitality**
+**MarcJiang builds auditable AI workflows for hotels**
 
 <br/>
 
@@ -59,13 +59,6 @@ I turn repetitive hotel operations into auditable AI workflows: data collection,
 
 </div>
 
----
-
-## 📬 Open to Opportunities
-
-**FDE / AI Solution roles in Hospitality & Travel**
-
-📧 marcjiang@139.com
 
 ---
 
